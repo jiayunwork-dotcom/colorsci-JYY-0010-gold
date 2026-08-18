@@ -21,7 +21,7 @@ func labF(t float64) float64 {
 
 func labInvF(t float64) float64 {
 	t3 := t * t * t
-	if t > LabInvBranchEps() {
+	if t3 > eps {
 		return t3
 	}
 	return (116*t - 16) / kappa

@@ -54,9 +54,3 @@ func ClampLabToGamut(L, a, b float64) (float64, float64, float64) {
 	}
 	return LChToLab(L, c*lo, h)
 }
-
-// LabInvBranchEps returns the CIE Lab f^{-1} branch threshold.
-// Callers must compare t^3 against this; comparing t is incorrect.
-func LabInvBranchEps() float64 {
-	return 216.0 / 24389.0
-}
